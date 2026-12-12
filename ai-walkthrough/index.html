@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>AI Walkthrough | Ross Applied AI Consulting</title>
+    <title>AI Walkthrough | Ross Applied</title>
     <meta
       name="description"
-      content="Interactive AI walkthrough that maps your business goals to Ross Applied AI services."
+      content="Interactive AI walkthrough that maps your business goals to Ross Applied services."
     />
     <meta name="robots" content="index, follow" />
     <meta name="theme-color" content="#11273d" />
@@ -32,11 +32,11 @@
     <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="nav" data-site-header>
       <div class="container nav-inner">
-        <a class="logo" href="/" aria-label="Ross Applied AI home">
+        <a class="logo" href="/" aria-label="Ross Applied home">
           <span class="logo-mark" aria-hidden="true">RA</span>
           <span class="logo-type">
             <strong>Ross Applied</strong>
-            <small>AI consulting · Tulsa</small>
+            <small>Consulting · Tulsa</small>
           </span>
         </a>
         <button
@@ -123,7 +123,7 @@
               >13%</progress>
             </div>
             <p class="walkthrough-message" id="assistantMessage">
-              Start with the shape of the business.
+              Tell us about your organization.
             </p>
           </aside>
 
@@ -132,7 +132,7 @@
               <p class="walkthrough-question-count" id="questionCount">
                 Question 1
               </p>
-              <h2 class="walkthrough-question" id="questionText">What type of business are you in?</h2>
+              <h2 class="walkthrough-question" id="questionText">What kind of organization do you work for?</h2>
               <div class="walkthrough-answer">
                 <label id="answerLabel" for="answerInput">Your answer</label>
                 <div class="walkthrough-input">
@@ -181,22 +181,22 @@
     <footer class="footer">
       <div class="container footer-grid">
         <div class="footer-brand">
-          <a class="logo" href="/" aria-label="Ross Applied AI home">
+          <a class="logo" href="/" aria-label="Ross Applied home">
             <span class="logo-mark" aria-hidden="true">RA</span>
             <span class="logo-type">
               <strong>Ross Applied</strong>
-              <small>AI consulting · Tulsa</small>
+              <small>Consulting · Tulsa</small>
             </span>
           </a>
           <p>
-            Practical AI strategy, implementation, and enablement for Oklahoma
-            businesses.
+            Data, software, and AI consulting for businesses and public agencies in Oklahoma.
           </p>
         </div>
         <div>
           <div class="footer-label">Explore</div>
           <nav class="list" aria-label="Footer">
             <a href="/services/">Services</a>
+            <a href="/services/records-data/">Records &amp; Data</a>
             <a href="/services/local-search-visibility/">Visibility Sprint</a>
             <a href="/case-studies/">Project Examples</a>
             <a href="/blog/">Insights</a>
@@ -212,8 +212,8 @@
         </div>
       </div>
       <div class="container footer-bottom">
-        <span>© <span data-current-year>2026</span> Ross Applied AI.</span>
-        <span>Strategy · Integration · Training · Implementation</span>
+        <span>© <span data-current-year>2026</span> Ross Applied.</span>
+        <span>Data · Software · AI · Training</span>
       </div>
     </footer>
 
@@ -222,9 +222,10 @@
         var questions = [
           {
             key: "industry",
-            prompt: "What type of business are you in?",
-            message: "Start with the shape of the business.",
+            prompt: "What kind of organization do you work for?",
+            message: "Tell us about your organization.",
             chips: [
+              "Public agency",
               "Professional services",
               "Healthcare",
               "Real estate",
