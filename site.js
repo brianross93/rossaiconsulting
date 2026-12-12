@@ -41,7 +41,7 @@
     });
 
     window.addEventListener("resize", function () {
-      if (window.innerWidth > 980) {
+      if (window.innerWidth > 1080) {
         setMenu(false);
       }
     });
@@ -71,5 +71,151 @@
 
   document.querySelectorAll("[data-current-year]").forEach(function (element) {
     element.textContent = String(new Date().getFullYear());
+  });
+
+  function copyTextToClipboard(text) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function (resolve, reject) {
+      try {
+        var area = document.createElement("textarea");
+        area.value = text;
+        area.setAttribute("readonly", "");
+        area.style.position = "fixed";
+        area.style.left = "-9999px";
+        document.body.appendChild(area);
+        area.select();
+        var ok = document.execCommand("copy");
+        document.body.removeChild(area);
+        if (ok) {
+          resolve();
+        } else {
+          reject(new Error("Copy failed"));
+        }
+      } catch (err) {
+        reject(err);
+      }
+    });
+  }
+
+  document.querySelectorAll("[data-copy-email]").forEach(function (button) {
+    var email = button.getAttribute("data-copy-email") || "hello@rossapplied.ai";
+    var statusId = button.getAttribute("data-copy-status");
+    var statusEl = statusId ? document.getElementById(statusId) : null;
+    var defaultLabel = button.textContent.trim();
+
+    button.addEventListener("click", function () {
+      copyTextToClipboard(email)
+        .then(function () {
+          button.textContent = "Copied";
+          if (statusEl) {
+            statusEl.textContent = "Copied " + email + " to clipboard.";
+          }
+          window.setTimeout(function () {
+            button.textContent = defaultLabel;
+          }, 2600);
+        })
+        .catch(function () {
+          if (statusEl) {
+            statusEl.textContent = "Email address: " + email;
+          }
+        });
+    });
+  });
+
+  document.querySelectorAll("[data-mailto-form]").forEach(function (form) {
+    var recipient = form.getAttribute("data-mailto-to") || "hello@rossapplied.ai";
+    var defaultSubject =
+      form.getAttribute("data-mailto-subject") || "Project inquiry — Ross Applied";
+    var statusSelector = form.getAttribute("data-mailto-status");
+    var statusEl = statusSelector ? document.querySelector(statusSelector) : null;
+    var copyBriefBtn = form.querySelector("[data-copy-brief]");
+
+    function buildPayload() {
+      var data = new FormData(form);
+      var lines = [];
+      var subjectParts = [];
+
+      form.querySelectorAll("input, select, textarea").forEach(function (field) {
+        if (!field.name || field.type === "submit" || field.type === "button") {
+          return;
+        }
+        var raw = String(data.get(field.name) || "").trim();
+        if (!raw) {
+          return;
+        }
+        var labelEl = field.id
+          ? form.querySelector('label[for="' + field.id + '"]')
+          : null;
+        var label = labelEl
+          ? labelEl.textContent.replace(/\(optional\)/i, "").trim()
+          : field.name;
+
+        if (field.name === "organization" || field.name === "agency") {
+          subjectParts.push(raw);
+        }
+        if (field.name === "scope" || field.name === "service") {
+          subjectParts.push(raw);
+        }
+
+        lines.push(label + ": " + raw);
+      });
+
+      var subject = subjectParts.length
+        ? defaultSubject + " (" + subjectParts.slice(0, 2).join(" — ") + ")"
+        : defaultSubject;
+      var body = lines.join("\n");
+      var href =
+        "mailto:" +
+        recipient +
+        "?subject=" +
+        encodeURIComponent(subject) +
+        "&body=" +
+        encodeURIComponent(body);
+
+      return { subject: subject, body: body, href: href };
+    }
+
+    form.addEventListener("submit", function (event) {
+      if (!form.checkValidity()) {
+        return;
+      }
+      event.preventDefault();
+      var payload = buildPayload();
+      if (statusEl) {
+        statusEl.textContent =
+          "Email draft prepared for " +
+          recipient +
+          ". If your mail client does not open, use Copy email or Copy brief text.";
+      }
+      window.location.href = payload.href;
+    });
+
+    if (copyBriefBtn) {
+      copyBriefBtn.addEventListener("click", function () {
+        var payload = buildPayload();
+        var fullText =
+          "To: " +
+          recipient +
+          "\nSubject: " +
+          payload.subject +
+          "\n\n" +
+          (payload.body || "(Fill in one or more fields above to include details.)");
+        copyTextToClipboard(fullText)
+          .then(function () {
+            if (statusEl) {
+              statusEl.textContent =
+                "Copied formatted inquiry text for " + recipient + ".";
+            }
+          })
+          .catch(function () {
+            if (statusEl) {
+              statusEl.textContent =
+                "Could not copy automatically. Email " + recipient + " directly.";
+            }
+          });
+      });
+    }
   });
 })();

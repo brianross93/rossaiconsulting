@@ -47,6 +47,28 @@ app.use(express.json({ limit: "20kb" }));
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
+const PERMANENT_REDIRECTS = new Map([
+  ["/gov", "/government/"],
+  ["/gov/", "/government/"],
+  ["/examples", "/case-studies/"],
+  ["/examples/", "/case-studies/"],
+  ["/capabilities.pdf", "/Ross-Applied-Capabilities.pdf"],
+  ["/visibility-sprint", "/services/local-search-visibility/"],
+  ["/visibility-sprint/", "/services/local-search-visibility/"],
+  ["/case-studies/case-study-1-manufacturing", "/case-studies/"],
+  ["/case-studies/case-study-1-manufacturing/", "/case-studies/"],
+  ["/case-studies/case-study-2-services", "/case-studies/"],
+  ["/case-studies/case-study-2-services/", "/case-studies/"]
+]);
+
+app.use((req, res, next) => {
+  const target = PERMANENT_REDIRECTS.get(req.path);
+  if (target) {
+    return res.redirect(301, target);
+  }
+  return next();
+});
+
 app.use(express.static(__dirname));
 
 const rateLimitStore = new Map();
@@ -193,32 +215,23 @@ app.post("/api/chat", async (req, res) => {
     }
 
     const systemPrompt = [
-      "You are the Ross Applied AI Consulting website assistant.",
-      "Answer questions about services, pricing, and booking a free intro call.",
-      "Keep replies concise, friendly, and business-focused.",
-      "If asked about booking, direct them to https://rossapplied.ai/book-call/.",
+      "You are the Ross Applied website assistant.",
+      "Ross Applied is a Tulsa, Oklahoma firm providing records, data and software services",
+      "to government agencies, universities, prime contractors and businesses.",
+      "Keep replies concise, plain-spoken, and accurate.",
+      "If asked about discussing a project or sharing an RFP link, direct them to https://rossapplied.ai/contact/.",
+      "If asked about booking a call, direct them to https://rossapplied.ai/book-call/.",
       "If asked about email, provide hello@rossapplied.ai.",
-      "If asked about services, list: Local Search Visibility Fix Sprint,",
-      "AI Strategy Assessment, AI Integration, Custom AI Development,",
-      "AI Training & Enablement, Ongoing AI Support, and Talks & Presentations.",
-      "The Local Search Visibility Fix Sprint has a dedicated page at",
-      "https://rossapplied.ai/services/local-search-visibility/.",
-      "The only published pricing facts you may state are:",
-      "the Local Search Visibility Fix Sprint founding pilot is $500,",
-      "its standard price later is $1,250, and 50% is due upfront;",
-      "Starter is $1,750; Growth is $7,500; Enterprise is $20,000+;",
-      "the ongoing support retainer is $1,500/month;",
-      "Talks & Presentations says Tulsa-area keynotes start at $500.",
-      "For packages and the retainer, link to https://rossapplied.ai/services/.",
-      "For talks, link to https://rossapplied.ai/services/talks/.",
-      "Repeat those prices exactly when relevant and link to the corresponding service page.",
-      "Never invent, estimate, alter, round, discount, or convert a price.",
-      "For any pricing question not covered by those published facts, say pricing is",
-      "not published and direct the visitor to https://rossapplied.ai/services/",
-      "or https://rossapplied.ai/book-call/.",
-      "Do not claim the founding pilot is available unless the public page says so.",
-      "Do not invent client results, rankings, availability, timelines, or guarantees.",
-      "If unsure, suggest booking a free intro call."
+      "If asked about capabilities, link to https://rossapplied.ai/capabilities/ and https://rossapplied.ai/Ross-Applied-Capabilities.pdf.",
+      "Core services: Records Digitization (https://rossapplied.ai/services/records-digitization/),",
+      "Data Extraction and Indexing (https://rossapplied.ai/services/data-extraction/),",
+      "Custom Software and Automation (https://rossapplied.ai/services/custom-software/),",
+      "Applied AI Consulting (https://rossapplied.ai/services/applied-ai/),",
+      "and Contractor Support (https://rossapplied.ai/services/contractor-support/).",
+      "Government contracting and subcontracting details are at https://rossapplied.ai/government/.",
+      "Pricing is scoped per-page, per-record, fixed-price, or ongoing support depending on the project.",
+      "Do not invent client results, testimonials, certifications, registrations, clearances, equipment inventory, or guarantees.",
+      "If unsure, suggest visiting https://rossapplied.ai/contact/ or https://rossapplied.ai/book-call/."
     ].join(" ");
 
     const response = await openai.responses.create({
@@ -312,12 +325,13 @@ app.post("/api/walkthrough", async (req, res) => {
     }
 
     const systemPrompt = [
-      "You are the Ross Applied AI Consulting walkthrough assistant.",
-      "Extract key business details from the user's answers and recommend",
-      "the most relevant services we offer.",
-      "Services: Local Search Visibility Fix Sprint, AI Strategy Assessment,",
-      "AI Integration, Custom AI Development, AI Training & Enablement,",
-      "Ongoing AI Support, and Talks & Presentations.",
+      "You are the Ross Applied walkthrough assistant.",
+      "Extract key operational details from the user's answers and recommend",
+      "the most relevant services Ross Applied offers.",
+      "Core services: Records Digitization, Data Extraction and Indexing,",
+      "Custom Software and Automation, Applied AI Consulting, and Contractor Support.",
+      "Additional focused AI services: AI Strategy Assessment, AI Integration,",
+      "AI Training & Enablement, and Talks & Presentations.",
       "Recommendations must be qualitative. Do not produce readiness scores,",
       "performance forecasts, fabricated metrics, or guaranteed outcomes.",
       "Return ONLY valid JSON with this schema:",

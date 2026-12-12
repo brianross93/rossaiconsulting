@@ -1,44 +1,34 @@
-Ross Applied AI Consulting (Ross Applied AI)
+Ross Applied
 https://rossapplied.ai
 
 Summary
-Ross Applied AI Consulting is a Tulsa-based AI consulting firm focused on practical, measurable business outcomes. We help businesses assess AI opportunities, integrate proven tools, train teams, and provide ongoing optimization. We also deliver AI talks and workshops.
+Ross Applied is a Tulsa, Oklahoma general technology services provider delivering custom software, workflow automation, data extraction and proprietary local-AI OCR, applied AI systems, records digitization, and contractor support for government agencies, universities, prime contractors, and businesses. Brian Ross, a former Microsoft product manager and graduate student in Applied AI at the University of Oklahoma, leads project delivery.
 
-Service Area
-Tulsa, OK, OKC, and the greater Oklahoma area.
+Buyers can hire Ross Applied for custom software builds, system integrations, data migrations, private AI tools, records digitization backlogs, or combined engagements. We scope the work, agree on acceptance criteria, staff each project to fit its workload, verify quality, and stand behind delivery. Specialized subcontractors are identified and approved as each contract requires.
 
 Core Services
-- Local Search Visibility Fix Sprint
-- AI Strategy Assessment
-- AI Integration
-- Custom AI Development
-- AI Training & Enablement
-- Ongoing AI Support
-- Talks & Presentations
+- Custom software and automation (https://rossapplied.ai/services/custom-software/) — web portals, internal applications, review queues, rules engines, dashboards, APIs, database integrations, training, ongoing support.
+- Data extraction, OCR, and indexing (https://rossapplied.ai/services/data-extraction/) — proprietary local-AI OCR software, structured field extraction, handwriting review, reconciliation, deduplication, metadata cleanup, database migration, import validation.
+- Applied AI consulting (https://rossapplied.ai/services/applied-ai/) — model evaluation, local inference, AI integration, staff training, built on our proprietary local-AI OCR and processing stack for private workflows without third-party AI APIs, with dual-pass extraction comparison, discrepancy routing, and agreement sampling.
+- Records digitization (https://rossapplied.ai/services/records-digitization/) — paper preparation, scanning, searchable PDFs, file inventories, page counts, exception reports. Onsite work, pickup, oversized drawings, and microfilm depend on location, equipment, and scope.
+- Contractor support (https://rossapplied.ai/services/contractor-support/) — bid monitoring, deadline tracking, bid package preparation, payment documentation review. Pre-bid attendance offered only when the buyer permits an authorized representative.
 
-Positioning
-Business-first AI transformation, not a Silicon Valley dev shop. Focus on results, ROI, and adoption for real-world teams.
-
-Pricing (public guidance)
-- Starter: $1,750 (1-day assessment + recommendations)
-- Growth: $7,500 (implementation + training)
-- Enterprise: $20,000+ (custom development)
-- Retainer: $1,500/month
-- Talks: Tulsa-area keynotes start at $500 (workshops quoted)
-
-Intro Call
-Free 30-minute intro call.
+Contracting & Pricing Structures
+Direct contracting and subcontracting. Per-page, per-record, fixed-price, and ongoing support arrangements matched to scope. Written custody, access, retention, and deletion terms per contract.
 
 Contact
+Location: Tulsa, Oklahoma
 Email: hello@rossapplied.ai
-Book a call: https://rossapplied.ai/book-call/
+Contact & project inquiry: https://rossapplied.ai/contact/
+Schedule a call: https://rossapplied.ai/book-call/
 
 Key Pages
 Home: https://rossapplied.ai/
 Services: https://rossapplied.ai/services/
-Local Search Visibility: https://rossapplied.ai/services/local-search-visibility/
-Talks: https://rossapplied.ai/services/talks/
+Government & Contracting: https://rossapplied.ai/government/
+Capabilities Statement (HTML): https://rossapplied.ai/capabilities/
+Capabilities Statement (PDF): https://rossapplied.ai/Ross-Applied-Capabilities.pdf
+Examples & Demonstrations: https://rossapplied.ai/case-studies/
 About: https://rossapplied.ai/about/
-Case Studies: https://rossapplied.ai/case-studies/
-Blog: https://rossapplied.ai/blog/
-Agent summary: https://rossapplied.ai/agents/
+Insights: https://rossapplied.ai/blog/
+Company Overview: https://rossapplied.ai/agents/

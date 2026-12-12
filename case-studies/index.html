@@ -1,34 +1,47 @@
- <!doctype html>
- <html lang="en">
-   <head>
-     <meta charset="utf-8" />
-     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Case Studies | Ross Applied AI</title>
-     <meta
-       name="description"
-      content="Representative AI workflow and implementation examples for Tulsa and Oklahoma businesses."
-     />
-     <link rel="canonical" href="https://rossapplied.ai/case-studies/" />
-    <meta name="theme-color" content="#11273d" />
-    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png" />
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Examples &amp; Demonstrations | Ross Applied</title>
+    <meta
+      name="description"
+      content="Working synthetic records extraction demonstration and illustrative custom workflow examples from Ross Applied in Tulsa, Oklahoma."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#162e51" />
+    <meta property="og:title" content="Examples &amp; Demonstrations | Ross Applied" />
+    <meta
+      property="og:description"
+      content="Inspect how dual-pass extraction, exception review, CSV export, and custom internal workflow screens operate using synthetic records."
+    />
+    <meta property="og:url" content="https://rossapplied.ai/case-studies/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://rossapplied.ai/og.png" />
+    <link rel="canonical" href="https://rossapplied.ai/case-studies/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="stylesheet" href="/styles.css" />
     <link rel="stylesheet" href="/refresh.css" />
     <link rel="stylesheet" href="/fixes.css" />
-     <link rel="preconnect" href="https://fonts.googleapis.com" />
-     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Newsreader:opsz,wght@6..72,500;6..72,600&amp;display=swap" rel="stylesheet" />
-       <script src="/site.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script src="/site.js" defer></script>
+    <script src="/demo.js" defer></script>
   </head>
-   <body>
-     <a class="skip-link" href="#main-content">Skip to content</a>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="nav" data-site-header>
       <div class="container nav-inner">
-        <a class="logo" href="/" aria-label="Ross Applied AI home">
+        <a class="logo" href="/" aria-label="Ross Applied home">
           <span class="logo-mark" aria-hidden="true">RA</span>
           <span class="logo-type">
             <strong>Ross Applied</strong>
-            <small>AI consulting · Tulsa</small>
+            <small>Technology · Software · Data</small>
           </span>
         </a>
         <button
@@ -43,91 +56,369 @@
         </button>
         <nav class="nav-links" id="site-navigation" aria-label="Primary">
           <a href="/services/">Services</a>
-          <a href="/about/">About</a>
-          <a href="/case-studies/">Case Studies</a>
+          <a href="/government/">Government</a>
+          <a href="/capabilities/">Capabilities</a>
+          <a href="/case-studies/">Examples</a>
           <a href="/blog/">Insights</a>
+          <a href="/about/">About</a>
           <a href="/contact/">Contact</a>
-          <a class="nav-mobile-cta" href="/book-call/">Book a call</a>
+          <a class="nav-mobile-cta" href="/contact/">Discuss a project</a>
         </nav>
-        <a class="button button-small nav-cta" href="/book-call/">Book a call</a>
+        <a class="button button-small nav-cta" href="/contact/">Discuss a project</a>
       </div>
     </header>
 
-         <main id="main-content">
+    <main id="main-content">
       <section class="hero">
-       <div class="container">
-<h1>Representative project examples</h1>
-         <p>
-           These published examples describe the shape of prior work. Client attribution, dates, and measurement methods are not currently included.
-         </p>
-       </div>
-     </section>
+        <div class="container">
+          <h1>Software demonstrations</h1>
+          <p>
+            Interactive previews of Ross Applied’s proprietary local-AI OCR
+            verification pipeline and custom review-queue software. Both run
+            locally in your browser with synthetic sample data—no upload and no
+            external AI call required.
+          </p>
+        </div>
+      </section>
 
-     <section class="section">
-       <div class="container card-grid">
-         <div class="card">
+      <section class="section" id="records-demo">
+        <div class="container">
+          <h2>Demonstration: synthetic records extraction &amp; review</h2>
+          <p class="lead">
+            Inspect a mock source document, compare two independent extraction
+            passes, resolve one flagged disagreement with keyboard or mouse, and
+            download a corrected CSV export—locally in your browser with no
+            external AI call and no personal data.
+          </p>
 
-           <h3>Manufacturing: AI-assisted quoting workflow</h3>
-           <p>
-             See how structured intake, proposal drafting, and human review can create a more consistent quoting process.
-           </p>
-           <a
-             class="button ghost"
-             href="/case-studies/case-study-1-manufacturing/"
-             >Explore workflow</a
-           >
-         </div>
-         <div class="card">
+          <div class="demo-shell" data-records-demo>
+            <div class="demo-header">
+              <div class="demo-header-title">
+                <strong>Demonstration: Dual-Pass Extraction &amp; Exception Review</strong>
+                <span>Synthetic county land records · Client-side only · Keyboard accessible</span>
+              </div>
+              <div class="demo-batch-status is-flagged" data-batch-status>
+                Batch status: 2 matched · 1 disagreement flagged on REC-04182
+              </div>
+            </div>
 
-           <h3>Professional services: automated client onboarding workflow</h3>
-           <p>
-             See how intake summaries, reminders, and document tracking can reduce repetitive onboarding work.
-           </p>
-           <a
-             class="button ghost"
-             href="/case-studies/case-study-2-services/"
-             >Explore workflow</a
-           >
-         </div>
-       </div>
-     </section>
+            <div class="demo-toolbar">
+              <div class="demo-tabs" role="tablist" aria-label="Synthetic sample records">
+                <button
+                  type="button"
+                  role="tab"
+                  class="demo-tab is-active"
+                  aria-selected="true"
+                  data-demo-record="0"
+                >
+                  REC-04182 · 1 Flagged
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  class="demo-tab"
+                  aria-selected="false"
+                  tabindex="-1"
+                  data-demo-record="1"
+                >
+                  REC-04183 · Sampled QA
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  class="demo-tab"
+                  aria-selected="false"
+                  tabindex="-1"
+                  data-demo-record="2"
+                >
+                  REC-04184 · Matched
+                </button>
+              </div>
+              <button type="button" class="button button-small ghost" data-reset-demo>
+                Reset demonstration
+              </button>
+            </div>
 
-     <section class="section alt">
-       <div class="container">
-         <h2>Have a workflow worth improving?</h2>
-         <p class="lead">
-           Let’s examine the process, establish a baseline, and choose a practical next step.
-         </p>
-         <a class="button" href="/book-call/">Book a Call</a>
-       </div>
-     </section>
+            <div class="demo-grid">
+              <div class="demo-source-pane">
+                <div class="demo-pane-heading">Mock Source Document (Synthetic)</div>
+                <div class="mock-doc">
+                  <div class="mock-doc-top">
+                    <h4 data-doc-title>Synthetic County Land Deed — Book 412, Page 88</h4>
+                    <span data-doc-batch>Batch DEMO-2026-01 · Item 1 of 3 (Synthetic)</span>
+                  </div>
+                  <div data-doc-body></div>
+                </div>
+                <p class="demo-source-note" data-doc-note></p>
+              </div>
 
-     </main>
+              <div class="demo-extract-pane">
+                <div class="demo-pane-heading">Extracted Fields Comparison (Pass A vs. Pass B)</div>
+                <div class="demo-table-wrap">
+                  <table class="demo-table">
+                    <thead>
+                      <tr>
+                        <th scope="col">Field</th>
+                        <th scope="col">Pass A</th>
+                        <th scope="col">Pass B</th>
+                        <th scope="col">Verification</th>
+                      </tr>
+                    </thead>
+                    <tbody data-fields-body></tbody>
+                  </table>
+                </div>
 
+                <div class="demo-review-box" data-review-box>
+                  <h4>Human review queue — Recording Date disagreement</h4>
+                  <p data-review-summary>
+                    Independent extraction passes disagreed (1984-08-19 vs 1984-08-14).
+                    Inspect the highlighted handwritten line on the source document and confirm the verified value.
+                  </p>
+                  <div class="demo-review-controls">
+                    <button
+                      type="button"
+                      class="button button-small ghost"
+                      aria-pressed="false"
+                      data-choose-a
+                    >
+                      Use Pass A (1984-08-19)
+                    </button>
+                    <button
+                      type="button"
+                      class="button button-small"
+                      aria-pressed="false"
+                      data-choose-b
+                    >
+                      Use Pass B (1984-08-14)
+                    </button>
+                  </div>
+                  <div class="demo-review-custom">
+                    <div>
+                      <label for="examplesCustomDate">Or confirm/edit verified value</label>
+                      <input
+                        id="examplesCustomDate"
+                        type="text"
+                        value="1984-08-14"
+                        data-custom-value
+                      />
+                    </div>
+                    <button type="button" class="button button-small secondary" data-confirm-review>
+                      Confirm &amp; resolve
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
 
+            <div class="demo-export-bar">
+              <div class="demo-export-head">
+                <div>
+                  <strong>Corrected CSV Export Preview (3 synthetic records)</strong>
+                  <p class="note" style="margin: 2px 0 0">
+                    Verification status distinguishes automatic two-pass matches, random agreement QA samples, and human resolutions.
+                  </p>
+                </div>
+                <button type="button" class="button button-small" data-export-csv>
+                  Download CSV export
+                </button>
+              </div>
+              <pre class="demo-csv-preview" data-csv-preview></pre>
+              <p class="sr-only" aria-live="polite" data-demo-live></p>
+            </div>
+          </div>
+        </div>
+      </section>
 
-     <footer class="footer">
+      <section class="section alt" id="transcript-workflow">
+        <div class="container">
+          <h2>Illustrative custom workflow: transcript review queue</h2>
+          <p class="lead">
+            An example of how Ross Applied designs internal software for
+            recurring document review—such as university transfer credit
+            evaluation—where deterministic rules and advisor oversight matter.
+            Labeled as an illustrative example, not a claimed university
+            contract.
+          </p>
+
+          <div class="workflow-shell" data-workflow-tabs>
+            <div class="workflow-top">
+              <div>
+                <strong>Illustrative Workflow: Transfer Transcript Evaluation &amp; Exception Queue</strong>
+                <span>Synthetic course data · Demonstrates custom software + rules engine + audit trail</span>
+              </div>
+              <a class="inline-link" href="/services/custom-software/">Custom software service →</a>
+            </div>
+            <div class="workflow-tabs" role="tablist" aria-label="Transcript workflow stages">
+              <button type="button" role="tab" class="workflow-tab is-active" aria-selected="true" id="ex-wf-tab-1" aria-controls="ex-wf-panel-1">
+                1. Intake &amp; Parsing
+              </button>
+              <button type="button" role="tab" class="workflow-tab" aria-selected="false" tabindex="-1" id="ex-wf-tab-2" aria-controls="ex-wf-panel-2">
+                2. Equivalency Rules Check
+              </button>
+              <button type="button" role="tab" class="workflow-tab" aria-selected="false" tabindex="-1" id="ex-wf-tab-3" aria-controls="ex-wf-panel-3">
+                3. Advisor Exception Queue
+              </button>
+              <button type="button" role="tab" class="workflow-tab" aria-selected="false" tabindex="-1" id="ex-wf-tab-4" aria-controls="ex-wf-panel-4">
+                4. SIS Export &amp; Audit Log
+              </button>
+            </div>
+
+            <div class="workflow-panel" role="tabpanel" id="ex-wf-panel-1" aria-labelledby="ex-wf-tab-1">
+              <div class="workflow-meta-grid">
+                <div class="workflow-meta-box">
+                  <span>Input</span>
+                  <strong>Official PDF or scanned paper transcripts</strong>
+                </div>
+                <div class="workflow-meta-box">
+                  <span>Extracted Fields</span>
+                  <strong>Institution code, term, course prefix/number, title, credits, grade</strong>
+                </div>
+                <div class="workflow-meta-box">
+                  <span>Integrity Check</span>
+                  <strong>Extracted credit sum verified against printed term total</strong>
+                </div>
+              </div>
+              <p>
+                Transcripts with unreadable seals, missing pages, or mismatched
+                credit sums are routed directly to a document-quality queue
+                before evaluation rules run.
+              </p>
+            </div>
+
+            <div class="workflow-panel" role="tabpanel" id="ex-wf-panel-2" aria-labelledby="ex-wf-tab-2" hidden>
+              <div class="demo-table-wrap">
+                <table class="demo-table">
+                  <thead>
+                    <tr>
+                      <th scope="col">Synthetic Course</th>
+                      <th scope="col">Credits / Grade</th>
+                      <th scope="col">Catalog Rule Result</th>
+                      <th scope="col">Status</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td class="mono-cell">MATH 2114 · Calculus I</td>
+                      <td class="mono-cell">4.0 · B</td>
+                      <td>Matched active articulation rule → MATH 1823</td>
+                      <td><span class="demo-pill demo-pill-ok">Ready</span></td>
+                    </tr>
+                    <tr>
+                      <td class="mono-cell">HIST 1483 · U.S. History to 1865</td>
+                      <td class="mono-cell">3.0 · A</td>
+                      <td>Matched active articulation rule → HIST 1483</td>
+                      <td><span class="demo-pill demo-pill-ok">Ready</span></td>
+                    </tr>
+                    <tr class="row-flagged">
+                      <td class="mono-cell">CS 2403 · Data Structures Lab</td>
+                      <td class="mono-cell">3.0 · B+</td>
+                      <td>Rule expired 2022 · Requires department syllabus check</td>
+                      <td><span class="demo-pill demo-pill-flag">Routed to advisor</span></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="workflow-panel" role="tabpanel" id="ex-wf-panel-3" aria-labelledby="ex-wf-tab-3" hidden>
+              <div class="workflow-meta-grid">
+                <div class="workflow-meta-box">
+                  <span>Side-by-Side View</span>
+                  <strong>Cropped transcript line beside candidate catalog equivalencies</strong>
+                </div>
+                <div class="workflow-meta-box">
+                  <span>Keyboard Speed</span>
+                  <strong>Approve, hold for syllabus, or assign elective credit with reason code</strong>
+                </div>
+                <div class="workflow-meta-box">
+                  <span>Decision Audit</span>
+                  <strong>Stores reviewer ID, timestamp, and policy note per course</strong>
+                </div>
+              </div>
+              <p>
+                Every policy judgment stays with qualified university staff,
+                while routine catalog lookups and math checks are handled
+                consistently.
+              </p>
+            </div>
+
+            <div class="workflow-panel" role="tabpanel" id="ex-wf-panel-4" aria-labelledby="ex-wf-tab-4" hidden>
+              <div class="workflow-meta-grid">
+                <div class="workflow-meta-box">
+                  <span>Deliverable</span>
+                  <strong>Validated CSV or API batch matching SIS import schema</strong>
+                </div>
+                <div class="workflow-meta-box">
+                  <span>QA Controls</span>
+                  <strong>Schema checks, duplicate prevention, and random sample review</strong>
+                </div>
+                <div class="workflow-meta-box">
+                  <span>Privacy</span>
+                  <strong>Deployable privately without sending student records to third-party AI APIs</strong>
+                </div>
+              </div>
+              <p>
+                Final exports include an exception summary and reconciliation
+                report so registrars can verify every imported credit hour.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h2>Want to test our local-AI OCR pipeline on your document type?</h2>
+          <p class="lead">
+            Send a brief description of your record types, destination schema,
+            or software specification and we can scope a sample-batch
+            evaluation under written custody terms.
+          </p>
+          <div class="cta">
+            <a class="button" href="/contact/">Discuss a project</a>
+            <a class="button ghost" href="/services/data-extraction/">Data extraction &amp; indexing</a>
+            <a class="button ghost" href="/capabilities/">View capabilities statement</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
       <div class="container footer-grid">
         <div class="footer-brand">
-          <a class="logo" href="/" aria-label="Ross Applied AI home">
+          <a class="logo" href="/" aria-label="Ross Applied home">
             <span class="logo-mark" aria-hidden="true">RA</span>
             <span class="logo-type">
               <strong>Ross Applied</strong>
-              <small>AI consulting · Tulsa</small>
+              <small>Technology · Software · Data</small>
             </span>
           </a>
           <p>
-            Practical AI strategy, implementation, and enablement for Oklahoma
-            businesses.
+            Tulsa, Oklahoma firm providing records digitization, data
+            extraction, custom software, applied AI consulting, and contractor
+            support.
           </p>
         </div>
         <div>
-          <div class="footer-label">Explore</div>
-          <nav class="list" aria-label="Footer">
-            <a href="/services/">Services</a>
-            <a href="/services/local-search-visibility/">Visibility Sprint</a>
-            <a href="/case-studies/">Project Examples</a>
-            <a href="/blog/">Insights</a>
+          <div class="footer-label">Services</div>
+          <nav class="list" aria-label="Services footer">
+            <a href="/services/records-digitization/">Records digitization</a>
+            <a href="/services/data-extraction/">Data extraction &amp; indexing</a>
+            <a href="/services/custom-software/">Custom software &amp; automation</a>
+            <a href="/services/applied-ai/">Applied AI consulting</a>
+            <a href="/services/contractor-support/">Contractor support</a>
+          </nav>
+        </div>
+        <div>
+          <div class="footer-label">Procurement &amp; Resources</div>
+          <nav class="list" aria-label="Resources footer">
+            <a href="/government/">Government &amp; contracting</a>
+            <a href="/capabilities/">Capabilities statement (HTML)</a>
+            <a href="/Ross-Applied-Capabilities.pdf" download>Capabilities statement (PDF)</a>
+            <a href="/case-studies/">Examples &amp; demonstrations</a>
+            <a href="/blog/">Insights &amp; articles</a>
+            <a href="/ai-walkthrough/">Applied AI walkthrough</a>
+            <a href="/services/local-search-visibility/">Local search visibility</a>
           </nav>
         </div>
         <div>
@@ -135,14 +426,17 @@
           <div class="list">
             <span>Tulsa, Oklahoma</span>
             <a href="mailto:hello@rossapplied.ai">hello@rossapplied.ai</a>
-            <a href="/book-call/">Book a call</a>
+            <a href="/contact/">Discuss a project</a>
+            <a href="/book-call/">Schedule a call</a>
+            <a href="/about/">About Ross Applied</a>
+            <a href="/agents/">Company overview</a>
           </div>
         </div>
       </div>
       <div class="container footer-bottom">
-        <span>© <span data-current-year>2026</span> Ross Applied AI.</span>
-        <span>Strategy · Integration · Training · Implementation</span>
+        <span>© <span data-current-year>2026</span> Ross Applied.</span>
+        <span>Custom Software · Data &amp; Local-AI OCR · Applied AI · Records Digitization · Contractor Support</span>
       </div>
     </footer>
-   </body>
- </html>
+  </body>
+</html>

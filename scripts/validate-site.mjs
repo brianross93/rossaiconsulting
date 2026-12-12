@@ -53,9 +53,10 @@ function targetForHref(href) {
 const files = await findHtml(root);
 const titles = new Map();
 const descriptions = new Map();
+const routePaths = new Set();
 
-if (files.length !== 27) {
-  errors.push(`Expected 27 HTML routes, found ${files.length}.`);
+if (files.length !== 32) {
+  errors.push(`Expected 32 HTML routes, found ${files.length}.`);
 }
 
 for (const file of files) {
@@ -65,6 +66,7 @@ for (const file of files) {
     relativeFile === "index.html"
       ? "/"
       : "/" + relativeFile.slice(0, -"index.html".length);
+  routePaths.add(routePath);
   const expectedCanonical = "https://rossapplied.ai" + routePath;
 
   if (count(html, /<h1\b/g) !== 1) {
@@ -102,6 +104,9 @@ for (const file of files) {
   }
   if (/class="[^"]*\b(?:tag|badge|project-sector|brief-kicker|report-kicker)\b/.test(html)) {
     fail(file, "contains an eyebrow-style label treatment");
+  }
+  if (html.includes("Ross Applied AI")) {
+    fail(file, "contains legacy 'Ross Applied AI' brand text");
   }
   if (html.includes("AI Opportunity Score")) {
     fail(file, "contains the removed pseudo-score");
@@ -173,8 +178,22 @@ const sitemap = await fs.readFile(path.join(root, "sitemap.xml"), "utf8");
 if (!sitemap.startsWith("<?xml")) {
   errors.push("sitemap.xml must start with its XML declaration");
 }
+for (const routePath of routePaths) {
+  const expectedLoc = `<loc>https://rossapplied.ai${routePath}</loc>`;
+  if (!sitemap.includes(expectedLoc)) {
+    errors.push(`sitemap.xml is missing ${expectedLoc}`);
+  }
+}
 
-for (const required of ["refresh.css", "fixes.css", "site.js", "og.png"]) {
+for (const required of [
+  "refresh.css",
+  "fixes.css",
+  "site.js",
+  "demo.js",
+  "og.png",
+  "favicon.svg",
+  "Ross-Applied-Capabilities.pdf"
+]) {
   try {
     await fs.access(path.join(root, required));
   } catch {
@@ -187,6 +206,6 @@ if (errors.length) {
   process.exitCode = 1;
 } else {
   console.log(
-    `Validated ${files.length} routes: unique metadata, one H1/main, shared shell, internal links, IDs, and inline scripts.`,
+    `Validated ${files.length} routes: unique metadata, brand consistency, one H1/main, shared shell, sitemap coverage, internal links, IDs, required assets, and inline scripts.`,
   );
 }

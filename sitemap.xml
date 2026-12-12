@@ -1,47 +1,68 @@
 <?xml version="1.0" encoding="UTF-8"?>
- <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-   <url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
     <loc>https://rossapplied.ai/</loc>
-   </url>
-   <url>
+  </url>
+  <url>
     <loc>https://rossapplied.ai/services/</loc>
-   </url>
-   <url>
-    <loc>https://rossapplied.ai/services/local-search-visibility/</loc>
-   </url>
-   <url>
+  </url>
+  <url>
+    <loc>https://rossapplied.ai/services/records-digitization/</loc>
+  </url>
+  <url>
+    <loc>https://rossapplied.ai/services/data-extraction/</loc>
+  </url>
+  <url>
+    <loc>https://rossapplied.ai/services/custom-software/</loc>
+  </url>
+  <url>
+    <loc>https://rossapplied.ai/services/applied-ai/</loc>
+  </url>
+  <url>
+    <loc>https://rossapplied.ai/services/contractor-support/</loc>
+  </url>
+  <url>
+    <loc>https://rossapplied.ai/government/</loc>
+  </url>
+  <url>
+    <loc>https://rossapplied.ai/capabilities/</loc>
+  </url>
+  <url>
+    <loc>https://rossapplied.ai/case-studies/</loc>
+  </url>
+  <url>
+    <loc>https://rossapplied.ai/about/</loc>
+  </url>
+  <url>
+    <loc>https://rossapplied.ai/contact/</loc>
+  </url>
+  <url>
+    <loc>https://rossapplied.ai/book-call/</loc>
+  </url>
+  <url>
     <loc>https://rossapplied.ai/services/ai-strategy-assessment/</loc>
-   </url>
-   <url>
+  </url>
+  <url>
     <loc>https://rossapplied.ai/services/ai-integration/</loc>
-   </url>
-   <url>
+  </url>
+  <url>
     <loc>https://rossapplied.ai/services/custom-ai-development/</loc>
-   </url>
-   <url>
+  </url>
+  <url>
     <loc>https://rossapplied.ai/services/ai-training/</loc>
-   </url>
+  </url>
   <url>
     <loc>https://rossapplied.ai/services/talks/</loc>
   </url>
   <url>
+    <loc>https://rossapplied.ai/services/local-search-visibility/</loc>
+  </url>
+  <url>
     <loc>https://rossapplied.ai/ai-walkthrough/</loc>
   </url>
-   <url>
-    <loc>https://rossapplied.ai/about/</loc>
-   </url>
-   <url>
-    <loc>https://rossapplied.ai/case-studies/</loc>
-   </url>
-   <url>
-    <loc>https://rossapplied.ai/case-studies/case-study-1-manufacturing/</loc>
-   </url>
-   <url>
-    <loc>https://rossapplied.ai/case-studies/case-study-2-services/</loc>
-   </url>
-   <url>
+  <url>
     <loc>https://rossapplied.ai/blog/</loc>
-   </url>
+  </url>
   <url>
     <loc>https://rossapplied.ai/blog/ai-in-tulsa-2025/</loc>
   </url>
@@ -72,13 +93,7 @@
   <url>
     <loc>https://rossapplied.ai/blog/ai-readiness-assessment/</loc>
   </url>
-   <url>
-    <loc>https://rossapplied.ai/contact/</loc>
-   </url>
-   <url>
-    <loc>https://rossapplied.ai/book-call/</loc>
-   </url>
   <url>
     <loc>https://rossapplied.ai/agents/</loc>
   </url>
- </urlset>
+</urlset>

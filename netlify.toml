@@ -6,3 +6,58 @@
   from = "/api/*"
   to = "https://rossaiconsulting.onrender.com/api/:splat"
   status = 200
+
+[[redirects]]
+  from = "/gov"
+  to = "/government/"
+  status = 301
+
+[[redirects]]
+  from = "/gov/"
+  to = "/government/"
+  status = 301
+
+[[redirects]]
+  from = "/examples"
+  to = "/case-studies/"
+  status = 301
+
+[[redirects]]
+  from = "/examples/"
+  to = "/case-studies/"
+  status = 301
+
+[[redirects]]
+  from = "/capabilities.pdf"
+  to = "/Ross-Applied-Capabilities.pdf"
+  status = 301
+
+[[redirects]]
+  from = "/visibility-sprint"
+  to = "/services/local-search-visibility/"
+  status = 301
+
+[[redirects]]
+  from = "/visibility-sprint/"
+  to = "/services/local-search-visibility/"
+  status = 301
+
+[[redirects]]
+  from = "/case-studies/case-study-1-manufacturing"
+  to = "/case-studies/"
+  status = 301
+
+[[redirects]]
+  from = "/case-studies/case-study-1-manufacturing/"
+  to = "/case-studies/"
+  status = 301
+
+[[redirects]]
+  from = "/case-studies/case-study-2-services"
+  to = "/case-studies/"
+  status = 301
+
+[[redirects]]
+  from = "/case-studies/case-study-2-services/"
+  to = "/case-studies/"
+  status = 301
