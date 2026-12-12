@@ -61,3 +61,13 @@
   from = "/case-studies/case-study-2-services/"
   to = "/case-studies/"
   status = 301
+
+[[redirects]]
+  from = "/services/records-data"
+  to = "/services/data-extraction/"
+  status = 301
+
+[[redirects]]
+  from = "/services/records-data/"
+  to = "/services/data-extraction/"
+  status = 301

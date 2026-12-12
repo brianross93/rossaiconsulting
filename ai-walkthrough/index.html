@@ -125,7 +125,7 @@
               >13%</progress>
             </div>
             <p class="walkthrough-message" id="assistantMessage">
-              Start with the shape of the business.
+              Tell us about your organization.
             </p>
           </aside>
 
@@ -134,7 +134,7 @@
               <p class="walkthrough-question-count" id="questionCount">
                 Question 1
               </p>
-              <h2 class="walkthrough-question" id="questionText">What type of business are you in?</h2>
+              <h2 class="walkthrough-question" id="questionText">What kind of organization do you work for?</h2>
               <div class="walkthrough-answer">
                 <label id="answerLabel" for="answerInput">Your answer</label>
                 <div class="walkthrough-input">
@@ -241,9 +241,10 @@
         var questions = [
           {
             key: "industry",
-            prompt: "What type of business are you in?",
-            message: "Start with the shape of the business.",
+            prompt: "What kind of organization do you work for?",
+            message: "Tell us about your organization.",
             chips: [
+              "Public agency",
               "Professional services",
               "Healthcare",
               "Real estate",

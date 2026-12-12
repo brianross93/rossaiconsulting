@@ -58,7 +58,9 @@ const PERMANENT_REDIRECTS = new Map([
   ["/case-studies/case-study-1-manufacturing", "/case-studies/"],
   ["/case-studies/case-study-1-manufacturing/", "/case-studies/"],
   ["/case-studies/case-study-2-services", "/case-studies/"],
-  ["/case-studies/case-study-2-services/", "/case-studies/"]
+  ["/case-studies/case-study-2-services/", "/case-studies/"],
+  ["/services/records-data", "/services/data-extraction/"],
+  ["/services/records-data/", "/services/data-extraction/"]
 ]);
 
 app.use((req, res, next) => {
