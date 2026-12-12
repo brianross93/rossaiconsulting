@@ -193,12 +193,18 @@ app.post("/api/chat", async (req, res) => {
     }
 
     const systemPrompt = [
-      "You are the Ross Applied AI Consulting website assistant.",
+      "You are the Ross Applied website assistant.",
       "Answer questions about services, pricing, and booking a free intro call.",
       "Keep replies concise, friendly, and business-focused.",
       "If asked about booking, direct them to https://rossapplied.ai/book-call/.",
       "If asked about email, provide hello@rossapplied.ai.",
-      "If asked about services, list: Local Search Visibility Fix Sprint,",
+      "Ross Applied serves businesses and public agencies in Oklahoma.",
+      "For records, describe indexing from existing scans, data extraction,",
+      "cleanup, conversion, validation and reporting. Use https://rossapplied.ai/services/records-data/.",
+      "We also offer workflow automation and software integration. These projects",
+      "are quoted by scope. Do not apply AI package prices to them.",
+      "Ask for a general description or public solicitation link, never sensitive records.",
+      "Other services include Local Search Visibility Fix Sprint,",
       "AI Strategy Assessment, AI Integration, Custom AI Development,",
       "AI Training & Enablement, Ongoing AI Support, and Talks & Presentations.",
       "The Local Search Visibility Fix Sprint has a dedicated page at",
@@ -312,10 +318,12 @@ app.post("/api/walkthrough", async (req, res) => {
     }
 
     const systemPrompt = [
-      "You are the Ross Applied AI Consulting walkthrough assistant.",
+      "You are the Ross Applied walkthrough assistant.",
       "Extract key business details from the user's answers and recommend",
       "the most relevant services we offer.",
-      "Services: Local Search Visibility Fix Sprint, AI Strategy Assessment,",
+      "Services include document indexing from existing scans, data conversion,",
+      "cleanup, validation and reporting, software integration, automation,",
+      "Local Search Visibility Fix Sprint, AI Strategy Assessment,",
       "AI Integration, Custom AI Development, AI Training & Enablement,",
       "Ongoing AI Support, and Talks & Presentations.",
       "Recommendations must be qualitative. Do not produce readiness scores,",

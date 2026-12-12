@@ -54,8 +54,8 @@ const files = await findHtml(root);
 const titles = new Map();
 const descriptions = new Map();
 
-if (files.length !== 27) {
-  errors.push(`Expected 27 HTML routes, found ${files.length}.`);
+if (files.length !== 28) {
+  errors.push(`Expected 28 HTML routes, found ${files.length}.`);
 }
 
 for (const file of files) {
@@ -102,6 +102,12 @@ for (const file of files) {
   }
   if (/class="[^"]*\b(?:tag|badge|project-sector|brief-kicker|report-kicker)\b/.test(html)) {
     fail(file, "contains an eyebrow-style label treatment");
+  }
+  if (html.includes("Ross Applied AI") || html.includes("AI consulting · Tulsa")) {
+    fail(file, "contains outdated company branding");
+  }
+  if (!html.includes('href="/services/records-data/"')) {
+    fail(file, "missing link to records and data services");
   }
   if (html.includes("AI Opportunity Score")) {
     fail(file, "contains the removed pseudo-score");

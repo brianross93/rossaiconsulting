@@ -1,13 +1,16 @@
-Ross Applied AI Consulting (Ross Applied AI)
+Ross Applied
 https://rossapplied.ai
 
 Summary
-Ross Applied AI Consulting is a Tulsa-based AI consulting firm focused on practical, measurable business outcomes. We help businesses assess AI opportunities, integrate proven tools, train teams, and provide ongoing optimization. We also deliver AI talks and workshops.
+Ross Applied is a Tulsa consulting practice offering records indexing, data services, software integration, workflow automation, and AI consulting to businesses and public agencies.
 
 Service Area
 Tulsa, OK, OKC, and the greater Oklahoma area.
 
 Core Services
+- Document indexing and extraction from existing scans
+- Data cleanup, conversion, validation, and reporting
+- Software integration and workflow automation
 - Local Search Visibility Fix Sprint
 - AI Strategy Assessment
 - AI Integration
@@ -17,9 +20,9 @@ Core Services
 - Talks & Presentations
 
 Positioning
-Business-first AI transformation, not a Silicon Valley dev shop. Focus on results, ROI, and adoption for real-world teams.
+Records, data, and integration projects are quoted by scope. AI is optional.
 
-Pricing (public guidance)
+AI consulting and training prices
 - Starter: $1,750 (1-day assessment + recommendations)
 - Growth: $7,500 (implementation + training)
 - Enterprise: $20,000+ (custom development)
@@ -36,9 +39,11 @@ Book a call: https://rossapplied.ai/book-call/
 Key Pages
 Home: https://rossapplied.ai/
 Services: https://rossapplied.ai/services/
+Records and data: https://rossapplied.ai/services/records-data/
 Local Search Visibility: https://rossapplied.ai/services/local-search-visibility/
 Talks: https://rossapplied.ai/services/talks/
 About: https://rossapplied.ai/about/
 Case Studies: https://rossapplied.ai/case-studies/
 Blog: https://rossapplied.ai/blog/
 Agent summary: https://rossapplied.ai/agents/
+
