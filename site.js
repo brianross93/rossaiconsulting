@@ -100,7 +100,7 @@
   }
 
   document.querySelectorAll("[data-copy-email]").forEach(function (button) {
-    var email = button.getAttribute("data-copy-email") || "hello@rossapplied.ai";
+    var email = button.getAttribute("data-copy-email") || "brianross@rossapplied.com";
     var statusId = button.getAttribute("data-copy-status");
     var statusEl = statusId ? document.getElementById(statusId) : null;
     var defaultLabel = button.textContent.trim();
@@ -125,7 +125,7 @@
   });
 
   document.querySelectorAll("[data-mailto-form]").forEach(function (form) {
-    var recipient = form.getAttribute("data-mailto-to") || "hello@rossapplied.ai";
+    var recipient = form.getAttribute("data-mailto-to") || "brianross@rossapplied.com";
     var defaultSubject =
       form.getAttribute("data-mailto-subject") || "Project inquiry — Ross Applied";
     var statusSelector = form.getAttribute("data-mailto-status");

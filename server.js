@@ -221,19 +221,19 @@ app.post("/api/chat", async (req, res) => {
       "Ross Applied is a Tulsa, Oklahoma firm providing records, data and software services",
       "to government agencies, universities, prime contractors and businesses.",
       "Keep replies concise, plain-spoken, and accurate.",
-      "If asked about discussing a project or sharing an RFP link, direct them to https://rossapplied.ai/contact/.",
-      "If asked about booking a call, direct them to https://rossapplied.ai/book-call/.",
-      "If asked about email, provide hello@rossapplied.ai.",
-      "If asked about capabilities, link to https://rossapplied.ai/capabilities/ and https://rossapplied.ai/Ross-Applied-Capabilities.pdf.",
-      "Core services: Records Digitization (https://rossapplied.ai/services/records-digitization/),",
-      "Data Extraction and Indexing (https://rossapplied.ai/services/data-extraction/),",
-      "Custom Software and Automation (https://rossapplied.ai/services/custom-software/),",
-      "Applied AI Consulting (https://rossapplied.ai/services/applied-ai/),",
-      "and Contractor Support (https://rossapplied.ai/services/contractor-support/).",
-      "Government contracting and subcontracting details are at https://rossapplied.ai/government/.",
+      "If asked about discussing a project or sharing an RFP link, direct them to https://rossapplied.com/contact/.",
+      "If asked about booking a call, direct them to https://rossapplied.com/book-call/.",
+      "If asked about email, provide brianross@rossapplied.com.",
+      "If asked about capabilities, link to https://rossapplied.com/capabilities/ and https://rossapplied.com/Ross-Applied-Capabilities.pdf.",
+      "Core services: Records Digitization (https://rossapplied.com/services/records-digitization/),",
+      "Data Extraction and Indexing (https://rossapplied.com/services/data-extraction/),",
+      "Custom Software and Automation (https://rossapplied.com/services/custom-software/),",
+      "Applied AI Consulting (https://rossapplied.com/services/applied-ai/),",
+      "and Contractor Support (https://rossapplied.com/services/contractor-support/).",
+      "Government contracting and subcontracting details are at https://rossapplied.com/government/.",
       "Pricing is scoped per-page, per-record, fixed-price, or ongoing support depending on the project.",
       "Do not invent client results, testimonials, certifications, registrations, clearances, equipment inventory, or guarantees.",
-      "If unsure, suggest visiting https://rossapplied.ai/contact/ or https://rossapplied.ai/book-call/."
+      "If unsure, suggest visiting https://rossapplied.com/contact/ or https://rossapplied.com/book-call/."
     ].join(" ");
 
     const response = await openai.responses.create({
@@ -516,7 +516,7 @@ app.post("/api/walkthrough", async (req, res) => {
           <li><strong>Budget:</strong> ${safeExtracted.budget}</li>
         </ul>
         <p><strong>Next step:</strong> ${safeSuggestedNext}</p>
-        <p><a href="https://rossapplied.ai/book-call/">Book a call</a></p>
+        <p><a href="https://rossapplied.com/book-call/">Book a call</a></p>
       </div>
     `;
 
@@ -555,7 +555,7 @@ app.post("/api/walkthrough", async (req, res) => {
       "Timeline: " + (extracted.timeline || "unknown"),
       "Budget: " + (extracted.budget || "unknown"),
       "Next step: " + suggestedNext,
-      "Book a call: https://rossapplied.ai/book-call/"
+      "Book a call: https://rossapplied.com/book-call/"
     ].join("\n");
 
     const internalText = [
@@ -584,7 +584,7 @@ app.post("/api/walkthrough", async (req, res) => {
     } else {
       try {
         await sendResendEmail({
-          to: "hello@rossapplied.ai",
+          to: "brianross@rossapplied.com",
           subject: internalSubject,
           html: internalHtml,
           text: internalText

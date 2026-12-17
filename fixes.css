@@ -19,6 +19,106 @@
   top: 14px;
 }
 
+a[href^="mailto:"],
+.cap-top,
+.gov-id-grid {
+  overflow-wrap: anywhere;
+}
+
+.cap-top .logo {
+  min-width: 0;
+  line-height: 1.25;
+}
+
+.cap-block .list > span {
+  display: block;
+}
+
+.section .cap-block .list > span::before {
+  display: none;
+}
+
+.gov-id-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px 32px;
+  margin: 20px 0 0;
+}
+
+.gov-id-grid > div {
+  border-top: 1px solid var(--ra-line);
+  padding-top: 12px;
+}
+
+.gov-id-grid dt {
+  color: var(--ra-ink);
+  font-weight: 700;
+}
+
+.gov-id-grid dd {
+  color: var(--ra-ink-soft);
+  margin: 4px 0 0;
+}
+
+.gov-id-grid a {
+  color: var(--ra-teal);
+  text-decoration: underline;
+}
+
+@media (max-width: 700px) {
+  .gov-id-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media print {
+  .cap-sheet {
+    font-size: 10pt;
+    line-height: 1.3;
+  }
+
+  .cap-top,
+  .cap-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 18px;
+  }
+
+  .cap-top,
+  .cap-block {
+    margin-bottom: 12px;
+  }
+
+  .cap-dl {
+    gap: 5px;
+  }
+
+  .cap-dl div {
+    break-inside: avoid;
+    padding-bottom: 4px;
+  }
+
+  .cap-block .list > span {
+    font-size: 9pt;
+    line-height: 1.3;
+    padding: 4px 0;
+    break-inside: avoid;
+  }
+
+  .cap-sheet p,
+  .cap-sheet .cap-dl dt,
+  .cap-sheet .cap-dl dd,
+  .cap-top > div {
+    font-size: 9pt !important;
+    line-height: 1.3;
+  }
+
+  .cap-block h2 {
+    break-after: avoid;
+    margin-bottom: 6px;
+  }
+}
+
 html.menu-open {
   overflow: hidden;
 }

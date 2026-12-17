@@ -67,7 +67,7 @@ for (const file of files) {
       ? "/"
       : "/" + relativeFile.slice(0, -"index.html".length);
   routePaths.add(routePath);
-  const expectedCanonical = "https://rossapplied.ai" + routePath;
+  const expectedCanonical = "https://rossapplied.com" + routePath;
 
   if (count(html, /<h1\b/g) !== 1) {
     fail(file, "must contain exactly one H1");
@@ -179,7 +179,7 @@ if (!sitemap.startsWith("<?xml")) {
   errors.push("sitemap.xml must start with its XML declaration");
 }
 for (const routePath of routePaths) {
-  const expectedLoc = `<loc>https://rossapplied.ai${routePath}</loc>`;
+  const expectedLoc = `<loc>https://rossapplied.com${routePath}</loc>`;
   if (!sitemap.includes(expectedLoc)) {
     errors.push(`sitemap.xml is missing ${expectedLoc}`);
   }

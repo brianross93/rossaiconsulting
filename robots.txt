@@ -1,4 +1,4 @@
  User-agent: *
  Allow: /
  
-Sitemap: https://rossapplied.ai/sitemap.xml
+Sitemap: https://rossapplied.com/sitemap.xml
